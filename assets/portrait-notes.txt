@@ -1,0 +1,5 @@
+Asset: tayyab-portrait.png
+Source: user-provided Clean Studio Portrait of Bearded Man.png.
+Background removal performed with built-in ImageGen tool. Original file preserved.
+
+Prompt: Remove ONLY the white/light studio background from the provided portrait. Produce a clean photorealistic transparent PNG cutout of exactly this same man. Preserve his exact identity, facial features, expression, skin tone, hairstyle and individual hair strands, beard, pose, black t-shirt, shoulders, arms, and original framing. Do not beautify, redraw, stylize, relight, recolor, or change clothing. Preserve natural fine hair edges with no white halo. Everything outside the person must be genuinely transparent. This is a precise background-removal edit, not a new portrait.
